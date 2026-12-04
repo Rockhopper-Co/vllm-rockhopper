@@ -1,0 +1,35 @@
+{
+  "tool": "zizmor",
+  "findings": [
+    {
+      "rule": "artipacked",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push.steps[*]#does not set persist-credentials: false#6ed9be03e935"
+    },
+    {
+      "rule": "excessive-permissions",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push#default permissions used due to no permissions: block"
+    },
+    {
+      "rule": "unpinned-uses",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push.steps[*].uses#action is not pinned to a hash (required by blanket policy)#6a647958c11e"
+    },
+    {
+      "rule": "unpinned-uses",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push.steps[*].uses#action is not pinned to a hash (required by blanket policy)#730ccb0c5f05"
+    },
+    {
+      "rule": "unpinned-uses",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push.steps[*].uses#action is not pinned to a hash (required by blanket policy)#c3fe249fe730"
+    },
+    {
+      "rule": "unpinned-uses",
+      "file": ".github/workflows/docker-push.yml",
+      "anchor": "jobs.build-and-push.steps[*].uses#action is not pinned to a hash (required by blanket policy)#f4980c6ac598"
+    }
+  ]
+}
